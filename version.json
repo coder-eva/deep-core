@@ -1,8 +1,8 @@
 {
- "code": 12,
- "name": "2.0",
- "notes": "Show your workout on the TV. Your phone becomes the remote.",
+ "code": 13,
+ "name": "2.1",
+ "notes": "Follow along by ear. Every step now says the breath and the movement together, with form cues built in.",
  "file": "deep-core.apk",
- "size": 7173358,
- "sha256": "97ba2a181474b8ca7a7bc5e65dd3519d258abdb030e7375b4b1be09975ca3ea6"
+ "size": 7501038,
+ "sha256": "c684e6a3473650b9c61af26937548a50bb483b62d39b3f273a8a19f3522e054e"
 }
