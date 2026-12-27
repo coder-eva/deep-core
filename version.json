@@ -1,8 +1,8 @@
 {
- "code": 9,
- "name": "1.7",
- "notes": "Better coaching: a new script for every move, cues that land at the right moment, and her ribs are back.",
+ "code": 10,
+ "name": "1.8",
+ "notes": "Better form cues for every move, with checks you can do yourself and the common mistake shown on the figure.",
  "file": "deep-core.apk",
- "size": 6964462,
- "sha256": "fc2d8dda43828f042e57ee6aaeb9b9007fce7b7810ba947dfccb123fdf7bff69"
+ "size": 7181550,
+ "sha256": "416464180228d75f2e7e6dcaec1baccb7493dfb0a2b4adb33770b531b3a2cf5d"
 }
