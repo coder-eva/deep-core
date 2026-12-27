@@ -1,8 +1,8 @@
 {
- "code": 10,
- "name": "1.8",
- "notes": "Better form cues for every move, with checks you can do yourself and the common mistake shown on the figure.",
+ "code": 11,
+ "name": "1.9",
+ "notes": "The coach now says less: when to breathe, one key form cue at a time, and where you are. Voice and screen match.",
  "file": "deep-core.apk",
- "size": 7181550,
- "sha256": "416464180228d75f2e7e6dcaec1baccb7493dfb0a2b4adb33770b531b3a2cf5d"
+ "size": 7169262,
+ "sha256": "95b25a29537b7b9295c2063bab424bb895149a9ae426407a090738e66ac01a37"
 }
