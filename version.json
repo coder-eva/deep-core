@@ -1,8 +1,8 @@
 {
- "code": 11,
- "name": "1.9",
- "notes": "The coach now says less: when to breathe, one key form cue at a time, and where you are. Voice and screen match.",
+ "code": 12,
+ "name": "2.0",
+ "notes": "Show your workout on the TV. Your phone becomes the remote.",
  "file": "deep-core.apk",
- "size": 7169262,
- "sha256": "95b25a29537b7b9295c2063bab424bb895149a9ae426407a090738e66ac01a37"
+ "size": 7173358,
+ "sha256": "97ba2a181474b8ca7a7bc5e65dd3519d258abdb030e7375b4b1be09975ca3ea6"
 }
